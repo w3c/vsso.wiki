@@ -10,6 +10,6 @@ Since the discussion on an evolution of the ontology has started there have been
 
 ![](https://user-images.githubusercontent.com/2179688/111995742-f07f7a80-8b21-11eb-8bf0-9a0c3252938e.png)
 
-1. `StaticVehicleAttributes` are defined in the proposal as subProperty of `hasStaticVehicleProperty`. [issue](../issues/10)
+1. `StaticVehicleAttributes` are defined in the proposal as subProperty of `hasStaticVehicleProperty`. [issue](../issues/9)
 1. VSS Branches are modeled as individuals of `VehicleComponent` and seen by some rather as sub-classes. [issue](../issues/8)
-1. VSS Instances are modeled as literals. Feedback was that they should be more explicit. [issue](../issues/9) 
+1. VSS Instances are modeled as literals. Feedback was that they should be more explicit. [issue](../issues/10) 
